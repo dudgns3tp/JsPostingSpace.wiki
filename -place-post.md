@@ -2,7 +2,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-|GET    | /main/banner| 배너 조회하기|
+|POST    | /place/post| image array test|
 
 
 
@@ -11,16 +11,25 @@
 
 ```json
 {
-    "Content-Type": "application/json"
+    "Content-Type": "multipart/form-data"
 }
 ```
+
+### ㅤ
+## Request Body
+```json
+{
+   image:"개수제한 없는데 너무 많이 넣지 맙시다"
+}
+
+
 
 #### ㅤ
 ## Response
 
 
 
-### < Success >
+### < Success > statusCode 200
 ```json
 {
     "message": "플레이스 업로드 완료",
@@ -63,7 +72,10 @@
 
 
 
-### < Fail >
+### < Fail > statusCode 400
 ```json
+{
+    "message": "이미지를 첨부해주세요"
+}
 ```
 
