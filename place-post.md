@@ -21,13 +21,13 @@
 {
    image:"개수제한 없는데 너무 많이 넣지 맙시다"
 }
+```
 
 
+--- 
 
 #### ㅤ
 ## Response
-
-
 
 ### < Success > statusCode 200
 ```json
