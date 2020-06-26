@@ -3,7 +3,7 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
 |POST    | /place/post| image array test|
-|ex|13.125.22.166/place/post/|요청예시|
+|ex|13.125.22.166:3000/place/post/|요청예시|
 
 
 ### ㅤ
@@ -11,7 +11,7 @@
 
 ```json
 {
-    "Content-Type": "multipart/form-data"
+    "Content-Type": "application/x-www-form-urlencoded"
 }
 ```
 
@@ -43,25 +43,31 @@
             "PCRoom"
         ],
         "imageUrl": [
-            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1592809261033.png",
-            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1592809261034.png",
-            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1592809261069.png"
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1593161199797.png",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1593161199798.png"
         ],
-        "createdDateTime": "2020-06-22T07:00:30.099Z",
-        "stations": [
-            "서동탄역",
-            "병점역",
-            "동탄역"
-        ],
+        "createdDateTime": "2020-06-26T08:46:27.629Z",
         "tagList": [
             "맛있는",
             "저렴한"
         ],
         "see": 0,
         "likePlace": 0,
-        "commentsCount": 0,
+        "bookMark": 0,
         "comments": [],
-        "_id": "5ef0572e0121c0644d43cb57",
+        "_id": "5ef5b5ef5613732408ac1890",
+        "stations": [
+            {
+                "_id": "5ef5b5ef5613732408ac1891",
+                "lineNumber": "1",
+                "stationName": "서동탄역"
+            },
+            {
+                "_id": "5ef5b5ef5613732408ac1892",
+                "lineNumber": "1",
+                "stationName": "병점역"
+            }
+        ],
         "placeName": "우리집",
         "description": "테스트",
         "upLoader": "최영훈",
